@@ -45,7 +45,7 @@
   },
   "devDependencies": {
     "eclint": "^2.1.0",
-    "markdownlint-cli": "^0.32.0",
+    "markdownlint-cli": "^0.50.1",
     "marked-man": "^0.7.0"
   }
 }
